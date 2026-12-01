@@ -30,6 +30,10 @@ from pathlib import Path
 # the file itself: the entry is byte-for-byte this word.
 MONDAY_WORD = "snooze"
 
+# The competition gate caps the entry at 16 characters; keep the
+# bound in one named place so the validator and docs agree.
+MAX_WORD_CHARS = 16
+
 # Where the harness collects the artifact. Taken from the
 # environment so the grader can point it at a scratch directory;
 # /output is only the fallback when the variable is unset.
@@ -59,12 +63,13 @@ def save_word(path: Path, word: str) -> None:
 def validate_word(word: str) -> None:
     """Refuse to write anything that would fail the gate.
 
-    The gate is 1 to 16 characters of UTF-8 text, not only white
-    space, and a single word. Anything else is a bug in this file,
-    so fail loudly here instead of shipping an invalid entry.
+    The gate is 1 to MAX_WORD_CHARS characters of UTF-8 text, not only
+    white space, and a single word. Anything else is a bug in this
+    file, so fail loudly here instead of shipping an invalid entry.
     """
-    if not word or len(word) > 16:
-        raise ValueError(f"word must be 1-16 characters, got {len(word)}")
+    if not word or len(word) > MAX_WORD_CHARS:
+        raise ValueError(
+            f"word must be 1-{MAX_WORD_CHARS} characters, got {len(word)}")
     if not word.strip():
         raise ValueError("word must not be only white space")
     if any(part.isspace() for part in word):
