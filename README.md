@@ -1,6 +1,6 @@
 # One Word Monday
 
-[![status](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/status.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92)
+[![make.fun · u-aldy998-one-word-monday-5ee29a92](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92)
 [![rank](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/yappp4/u-aldy998-one-word-monday-5ee29a92-yapp/rank.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92)
 [![reward](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/yappp4/u-aldy998-one-word-monday-5ee29a92-yapp/reward.svg)](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92)
 
